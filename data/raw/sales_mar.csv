@@ -1,0 +1,6 @@
+﻿OrderID,OrderDate,Region,Product,Category,Sales,Quantity,Profit
+3001,03-01-2024,West,Laptop,Electronics,1250,2,210
+3002,03-02-2024,East,Chair,Furniture,310,3,55
+3003,03-03-2024,South,Phone,Electronics,900,1,140
+3004,03-04-2024,West,Tablet,Electronics,650,2,100
+3005,03-05-2024,South,,Electronics,700,1,110

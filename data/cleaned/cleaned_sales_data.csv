@@ -1,0 +1,16 @@
+order_id,order_date,region,product,category,sales,quantity,profit,month,year
+2001,2024-01-02,West,Laptop,Electronics,1300.0,2,220.0,January,2024
+2002,2024-02-02,East,Chair,Furniture,320.0,2,60.0,February,2024
+2003,2024-03-02,South,Phone,Electronics,850.0,1,130.0,March,2024
+2004,2024-04-02,West,Tablet,Electronics,700.0,2,90.0,April,2024
+2005,2024-05-02,West,Laptop,Electronics,1200.0,2,200.0,May,2024
+1001,2024-05-01,West,Laptop,Electronics,1200.0,2,200.0,May,2024
+1002,2024-06-01,East,Chair,Furniture,300.0,3,50.0,June,2024
+1003,2024-07-01,South,Phone,Electronics,800.0,1,120.0,July,2024
+1004,2024-08-01,West,Tablet,Electronics,600.0,2,0.0,August,2024
+1005,2024-09-01,North,Desk,Furniture,450.0,2,80.0,September,2024
+3001,2024-03-01,West,Laptop,Electronics,1250.0,2,210.0,March,2024
+3002,2024-03-02,East,Chair,Furniture,310.0,3,55.0,March,2024
+3003,2024-03-03,South,Phone,Electronics,900.0,1,140.0,March,2024
+3004,2024-03-04,West,Tablet,Electronics,650.0,2,100.0,March,2024
+3005,2024-03-05,South,,Electronics,700.0,1,110.0,March,2024

@@ -1,0 +1,6 @@
+﻿order_id,order_date,region,product,category,sales,quantity,profit
+2001,01-02-2024,west,laptop,Electronics,1300,2,220
+2002,02-02-2024,EAST,Chair,Furniture,320,2,60
+2003,03-02-2024,South,Phone,Electronics,850,1,130
+2004,04-02-2024,West,Tablet,Electronics,,2,90
+2005,05-02-2024,West, Laptop ,Electronics,1200,2,200
