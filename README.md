@@ -1,91 +1,203 @@
-# Sales Data Pipeline & Interactive Dashboard
+<div align="center">
 
-## Project Summary
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=22C55E&center=true&vCenter=true&width=800&height=70&lines=⚡+Automated+Sales+Data+Pipeline;Multi-Source+Ingestion+·+Auto+Cleaning+·+Live+Dashboard;Python+·+Pandas+·+Plotly+·+Jupyter;West+Region+%231+·+Electronics+Top+Category" alt="Typing SVG" />
 
-This project demonstrates an end-to-end data analysis workflow, including data ingestion, cleaning, transformation, and visualization. Multiple messy sales datasets are processed using Python to generate meaningful business insights and an interactive dashboard.
+<br/>
 
-## Key Features
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![HTML](https://img.shields.io/badge/Dashboard-HTML+Export-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-* Automated processing of multiple CSV files
-* Data cleaning and transformation using Pandas
-* Handling missing values and duplicate records
-* Standardization of inconsistent column formats
-* Creation of time-based features (month, year)
-* Visual analysis using Matplotlib and Plotly
-* Interactive dashboard for business insights
+[![Stars](https://img.shields.io/github/stars/Reyazgitwork/automated-sales-data-pipeline-dashboard?style=social)](https://github.com/Reyazgitwork/automated-sales-data-pipeline-dashboard/stargazers)
+[![Last Commit](https://img.shields.io/github/last-commit/Reyazgitwork/automated-sales-data-pipeline-dashboard?color=22C55E)](https://github.com/Reyazgitwork/automated-sales-data-pipeline-dashboard/commits/main)
+![Profile Views](https://komarev.com/ghpvc/?username=Reyazgitwork&label=Profile+Views&color=22C55E&style=flat-square)
 
-## Tech Stack
+</div>
 
-* Python
-* Pandas
-* Matplotlib
-* Plotly
-* Jupyter Notebook
+---
 
-## Workflow
+## 📌 Project Overview
 
-1. Load raw sales data from multiple files
-2. Clean and standardize data
-3. Merge datasets into a single structured dataset
-4. Perform exploratory data analysis
-5. Generate visual insights
-6. Export an interactive dashboard
+An **automated, end-to-end sales data pipeline** that ingests multiple messy CSV files, applies standardized cleaning and transformation logic via Python and Pandas, and delivers an **interactive Plotly dashboard** exported as a standalone HTML file — no server required.
 
-## Insights Generated
+Built to mirror real-world sales analytics workflows: raw multi-source data in, clean business insights out.
 
-* West region recorded the highest overall sales
-* Electronics category significantly outperformed other categories
-* Sales patterns varied across months, indicating potential trends
-* Product-level analysis identified top-performing items
+---
 
-## Dashboard Preview
+## 🏆 Key Insights
 
-![Monthly Sales Trend](outputs/screenshots/monthly_sales.png)
+<div align="center">
 
-![Regional Sales Distribution](outputs/screenshots/region_sales.png)
+| 📊 Dimension | 🔍 Finding |
+|:---|:---|
+| 🏆 **Top Region** | West region recorded the highest overall sales across all periods |
+| 📦 **Top Category** | Electronics significantly outperformed all other product categories |
+| 📈 **Sales Patterns** | Clear month-over-month variation — seasonal trends identified |
+| 🛍️ **Product Level** | Top-performing SKUs identified for prioritized inventory & marketing |
+| 🧹 **Data Quality** | Missing values, duplicates & inconsistent column formats auto-resolved |
+| 📁 **Pipeline Output** | Cleaned dataset + interactive HTML dashboard generated automatically |
 
-![Product Performance](outputs/screenshots/product_sales.png)
+</div>
 
-## How to Execute
+---
 
-Install required libraries:
+## 🏗️ Pipeline Architecture
 
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                        RAW DATA SOURCES                             │
+│            Multiple messy CSV files  [ /data/raw/ ]                 │
+│        Inconsistent columns · Missing values · Duplicates           │
+└────────────────────────────┬────────────────────────────────────────┘
+                             │
+                             ▼
+┌─────────────────────────────────────────────────────────────────────┐
+│              PIPELINE SCRIPT  [ scripts/data_pipeline.py ]          │
+│                                                                     │
+│  ① Ingest      → Load all CSV files automatically                  │
+│  ② Clean       → Handle nulls, remove duplicates, fix formats       │
+│  ③ Standardize → Normalize column names, data types, date formats   │
+│  ④ Engineer    → Create month, year, quarter time features          │
+│  ⑤ Merge       → Combine into single structured master dataset      │
+│  ⑥ Export      → Save cleaned CSV to /data/cleaned/                 │
+└────────────────────────────┬────────────────────────────────────────┘
+                             │
+                             ▼
+┌─────────────────────────────────────────────────────────────────────┐
+│           ANALYSIS NOTEBOOK  [ notebooks/sales_analysis.ipynb ]     │
+│                                                                     │
+│  → Exploratory Data Analysis (EDA)                                  │
+│  → Regional sales breakdown                                         │
+│  → Category performance ranking                                     │
+│  → Monthly trend analysis                                           │
+│  → Product-level deep dive                                          │
+└────────────────────────────┬────────────────────────────────────────┘
+                             │
+                             ▼
+┌─────────────────────────────────────────────────────────────────────┐
+│              INTERACTIVE DASHBOARD  [ outputs/dashboard.html ]      │
+│                                                                     │
+│   📈 Monthly Sales Trend   🗺️ Regional Distribution                 │
+│   🛍️ Product Performance   📦 Category Breakdown                    │
+│                                                                     │
+│          Powered by Plotly · Exported as standalone HTML            │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## ⚙️ Tech Stack
+
+| Tool | Purpose |
+|------|---------|
+| **Python** | Core pipeline scripting and automation |
+| **Pandas** | Data ingestion, cleaning, transformation, merging |
+| **Plotly** | Interactive chart generation and HTML dashboard export |
+| **Matplotlib** | Static chart generation for reports |
+| **Jupyter Notebook** | Exploratory data analysis environment |
+| **HTML** | Standalone dashboard output — shareable with no setup |
+
+---
+
+## 🗂️ Project Structure
+
+```
+automated-sales-data-pipeline-dashboard/
+│
+├── data/
+│   ├── raw/                        # Original messy CSV source files
+│   └── cleaned/                    # Pipeline output — clean master dataset
+│
+├── notebooks/
+│   └── sales_analysis.ipynb        # EDA, visualizations, insight generation
+│
+├── outputs/
+│   ├── dashboard.html              # Interactive Plotly dashboard (standalone)
+│   └── screenshots/
+│       ├── monthly_sales.png       # Monthly trend chart
+│       ├── region_sales.png        # Regional distribution chart
+│       └── product_sales.png       # Product performance chart
+│
+├── scripts/
+│   └── data_pipeline.py            # Automated ingestion, cleaning & export
+│
+├── .gitignore
+├── requirements.txt
+└── README.md
+```
+
+---
+
+## 📊 Dashboard Preview
+
+### 📈 Monthly Sales Trend
+[![Monthly Sales Trend](https://github.com/Reyazgitwork/automated-sales-data-pipeline-dashboard/raw/main/outputs/screenshots/monthly_sales.png)](https://github.com/Reyazgitwork/automated-sales-data-pipeline-dashboard/blob/main/outputs/screenshots/monthly_sales.png)
+
+### 🗺️ Regional Sales Distribution
+[![Regional Sales](https://github.com/Reyazgitwork/automated-sales-data-pipeline-dashboard/raw/main/outputs/screenshots/region_sales.png)](https://github.com/Reyazgitwork/automated-sales-data-pipeline-dashboard/blob/main/outputs/screenshots/region_sales.png)
+
+### 🛍️ Product Performance
+[![Product Performance](https://github.com/Reyazgitwork/automated-sales-data-pipeline-dashboard/raw/main/outputs/screenshots/product_sales.png)](https://github.com/Reyazgitwork/automated-sales-data-pipeline-dashboard/blob/main/outputs/screenshots/product_sales.png)
+
+---
+
+## 🚀 How to Run
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/Reyazgitwork/automated-sales-data-pipeline-dashboard.git
+cd automated-sales-data-pipeline-dashboard
+```
+
+### 2. Install dependencies
 ```bash
 pip install -r requirements.txt
 ```
 
-Run data pipeline:
-
+### 3. Run the automated pipeline
 ```bash
 python scripts/data_pipeline.py
+# Output: data/cleaned/cleaned_sales.csv
 ```
 
-Run analysis notebook:
-
+### 4. Run the analysis notebook
 ```bash
-notebooks/sales_analysis.ipynb
+Jupyter Notebook notebooks/sales_analysis.ipynb
 ```
 
-## Project Structure
-
-```
-├── data/
-│   ├── raw/
-│   └── cleaned/
-├── notebooks/
-├── outputs/
-├── scripts/
-├── .gitignore
-├── README.md
-└── requirements.txt
+### 5. Open the interactive dashboard
+```bash
+# Open in any browser — no server needed,
+open outputs/dashboard.html
 ```
 
-## Outputs
+---
 
-* Cleaned dataset for analysis
-* Visual charts for insights
-* Interactive dashboard (HTML format)
+## 📦 Pipeline Outputs
 
-## Resume Highlight
+| Output | Location | Description |
+|--------|----------|-------------|
+| Cleaned dataset | `data/cleaned/` | Merged, standardized master CSV |
+| Visual charts | `outputs/screenshots/` | Static PNG charts for reporting |
+| Interactive dashboard | `outputs/dashboard.html` | Standalone Plotly HTML — open in any browser |
 
-Developed an automated data pipeline using Python and Pandas to clean and integrate multiple datasets, and built an interactive dashboard using Plotly to analyze sales trends and business performance.
+---
+
+## 🤝 Connect
+
+<div align="center">
+
+**Mohammad Reyaz Shaik** — Analytics Engineer
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-reyaz-shaik)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Reyazgitwork)
+[![Portfolio](https://img.shields.io/badge/More_Projects-View_All-22C55E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Reyazgitwork)
+
+<br/>
+
+<sub>Built with ⚡ Python · 🐼 Pandas · 📊 Plotly · 📓 Jupyter</sub>
+
+</div>
